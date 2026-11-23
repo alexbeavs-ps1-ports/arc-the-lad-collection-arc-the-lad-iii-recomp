@@ -1,0 +1,107 @@
+{
+  "format_version": 1,
+  "id": "arc-the-lad-collection-arc-the-lad-iii-psx",
+  "name": "Arc the Lad Collection - Arc the Lad III",
+  "kind": "recomp",
+  "platform": "psx",
+  "source_repo": "arc-the-lad-collection-arc-the-lad-iii-recomp",
+  "rom_identity": {
+    "crc32": [
+      "b32be5a3",
+      "6d64aa1c"
+    ],
+    "md5": [
+      "a16911072393d5c3850400cfea6876f7",
+      "f957f526e8a45255c687bec8a8459541"
+    ],
+    "sha1": [
+      "3befd90691292a89bab4dd44b495d53d98e0256d",
+      "e138bec408d7ae8230c63777c44114712e8f99bc"
+    ],
+    "disc_serials": [
+      "SLUS-01253",
+      "SLUS-01254"
+    ],
+    "sizes": [
+      639461760,
+      731972976
+    ],
+    "filenames": [
+      "Arc the Lad Collection - Arc the Lad III (USA) (Disc 1).cue",
+      "Arc the Lad Collection - Arc the Lad III (USA) (Disc 1).bin",
+      "Arc the Lad Collection - Arc the Lad III (USA) (Disc 2).cue",
+      "Arc the Lad Collection - Arc the Lad III (USA) (Disc 2).bin"
+    ],
+    "track_counts": [
+      1,
+      1
+    ],
+    "disc_fps": [
+      "6e082bcc17ed056c2c3bfed1b6f7639ee3dc57649e73eb58c6beb8bf3fdc749f",
+      "6722233230f75f2a2b7e740c3f4b2ac3b35e10c8f9faa0d75deb05dc1d9411a9"
+    ],
+    "require_cue": true
+  },
+  "rom_extensions": [
+    ".cue",
+    ".bin",
+    ".chd"
+  ],
+  "bios_identity": {
+    "required": true,
+    "name": "SCPH1001.BIN",
+    "profile": "SCPH1001",
+    "crc32": [
+      "37157331"
+    ],
+    "md5": [
+      "924e392ed05558ffdb115408c263dccf"
+    ],
+    "sha1": [
+      "10155d8d6e6e832d6ea66db9bc098321fb5e8ebf"
+    ],
+    "sha256": [
+      "71af94d1e47a68c11e8fdb9f8368040601514a42a5a399cda48c7d3bff1e99d3"
+    ],
+    "sizes": [
+      524288
+    ],
+    "filenames": [
+      "SCPH1001.BIN"
+    ]
+  },
+  "release": {
+    "github": "alexbeavs-ps1-ports/arc-the-lad-collection-arc-the-lad-iii-recomp",
+    "allow_prerelease": false,
+    "asset_glob": {
+      "windows-x64": "arc-the-lad-collection-arc-the-lad-iii-*-windows-x64.zip",
+      "linux-x64": "arc-the-lad-collection-arc-the-lad-iii-*-linux-x64.zip",
+      "macos-arm64": "arc-the-lad-collection-arc-the-lad-iii-*-macos-arm64.zip",
+      "macos-x64": "arc-the-lad-collection-arc-the-lad-iii-*-macos-x64.zip"
+    }
+  },
+  "launch": {
+    "windows": "arc_the_lad_collection_arc_the_lad_iii.exe",
+    "linux": "arc_the_lad_collection_arc_the_lad_iii",
+    "macos": "arc_the_lad_collection_arc_the_lad_iii"
+  },
+  "build": {
+    "source": {
+      "github": "alexbeavs-ps1-ports/arc-the-lad-collection-arc-the-lad-iii-recomp",
+      "ref": ""
+    },
+    "toolchain": {
+      "id": "cmake-clang-v1",
+      "min_version": "1.0.14"
+    },
+    "generate": {
+      "engine": "psxrecomp",
+      "config": "game.toml"
+    },
+    "cmake": {
+      "build_dir": "build",
+      "target": "psx-runtime",
+      "config": "Release"
+    }
+  }
+}
